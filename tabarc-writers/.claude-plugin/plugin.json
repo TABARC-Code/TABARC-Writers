@@ -1,0 +1,7 @@
+{
+  "name": "tabarc-writers",
+  "version": "1.0.0",
+  "description": "TABARC-Code professional novel writing plugin: 37 interconnected skills, smart stage routing, writing session dashboard, and always-active prose directives.",
+  "author": { "name": "TABARC-Code", "email": "hello@tabarc.com" },
+  "types": "./types/index.d.ts"
+}

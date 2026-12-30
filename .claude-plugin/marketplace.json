@@ -1,0 +1,20 @@
+{
+  "name": "tabarc-code-marketplace",
+  "description": "Marketplace for TABARC-Code — professional novel-writing skills for Claude Code",
+  "owner": {
+    "name": "TABARC-Code",
+    "email": "hello@tabarc.com"
+  },
+  "plugins": [
+    {
+      "name": "tabarc-code",
+      "description": "Professional novel-writing plugin: 37 interconnected skills covering brainstorming, outlining, drafting, prose polish, editorial review, continuity checking, and manuscript finishing",
+      "version": "1.1.0",
+      "source": "./",
+      "author": {
+        "name": "TABARC-Code",
+        "email": "hello@tabarc.com"
+      }
+    }
+  ]
+}
